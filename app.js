@@ -14,7 +14,7 @@ app.get('/categories', (req, res) => {
 });
 
 app.get('/about', (req, res) => {
-    res.send('My name is Javier. I am a student learning Backend Development. I am learning how to build APIs using Express.');
+    res.send('My name is Javier. I am a student learning Backend Development.');
 });
 
 app.listen(3000, () => {
